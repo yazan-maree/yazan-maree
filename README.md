@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Yazan 
 
-<!--
-**yazan-maree/yazan-maree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student interested in Networking, Cybersecurity, and Web Development.
 
-Here are some ideas to get you started:
+## About Me
+-  Computer Engineering student
+-  Learning Networking and CCNA fundamentals
+-  Interested in Cybersecurity and ethical hacking
+-  Building projects using HTML, CSS, JavaScript, PHP, and APIs
+-  Always improving through practical projects and labs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- CCNA Networking
+- Front-End Development
+- PHP & APIs
+- Git and GitHub
+- Cybersecurity basics on Hack The Box
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- Git & GitHub
+- Linux basics
+
+## Goals
+- Build real-world projects
+- Improve my problem-solving skills
+- Grow in networking and cybersecurity
+- Share my learning journey on GitHub
+
+## Connect With Me
+- GitHub: @yazan-maree
